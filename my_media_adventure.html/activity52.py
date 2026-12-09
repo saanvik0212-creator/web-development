@@ -1,4 +1,4 @@
-names = ["Tara", "Sneha", "Tanai","sahasra","riya"]
+names = ["Tara", "Sneha", "Sitara","sahasra","riya"]
 scores = [66, 80, 97, 72, 74]
 steps = 0
 # for i in range(0,5):
